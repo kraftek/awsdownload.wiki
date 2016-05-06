@@ -52,6 +52,7 @@ The user to connect to the proxy. If no authentication required, it should be om
 The password to connect to the proxy. If no authentication required, it should be omitted.
 * -ptype/--proxy.type <http|socks>:
 The proxy type.
+  
 ## Usage examples
 ### Offline mode
 java -jar S2ProductDownloader-1.0.jar --input /home/productfolder --ma NAN
