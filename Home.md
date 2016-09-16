@@ -52,6 +52,10 @@ The user to connect to the proxy. If no authentication required, it should be om
 The password to connect to the proxy. If no authentication required, it should be omitted.
 * -ptype/--proxy.type <http|socks>:
 The proxy type.
+* -aws/--aws:
+Perform the search directly into AWS bucket (slower, but doesn't go through SciHub).
+* -v/--verbose:
+Produces verbose output/logs.
   
 ## Usage examples
 ### Offline mode
