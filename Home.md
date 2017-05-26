@@ -56,6 +56,10 @@ The proxy type.
 Perform the search directly into AWS bucket (slower, but doesn't go through SciHub).
 * -v/--verbose:
 Produces verbose output/logs.
+* -b/--bands <band1  band2 ...>:
+The list of S2/L8 band names, space-separated, to be downloaded
+* -s22/--s2pt <S2MSI1C|S2MSI2Ap>:
+Sentinel-2 product type
   
 ## Usage examples
 ### Offline mode
