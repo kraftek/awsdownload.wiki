@@ -30,8 +30,8 @@ The maximum number of products returned. If not specified, defaults to 10.
 Instructs the tool to compress each of the downloaded products into a zip archive.
 * -d/--delete:
 Used together with -z/--zip, deletes the product folders after compression.
-* -s/--store <AWS|SCIHUB>:
-The store of products from which to download products. Can be either AWS or SCIHUB. If not specified, defaults to SCIHUB.
+* -s/--store <AWS|SCIHUB|LOCAL>:
+The store of products from which to download products. If not specified, defaults to SCIHUB. LOCAL should be used only if you are using a local product archive.
 * -ma/--ma <NONE|NAN|INTERPOLATE>:
 Fill-in the missing angles grids (if absent) following one of the methods: NONE (no change), NAN (fill with NaN), INTERPOLATE (interpolate values).
 * -ro/--relative.orbit:
@@ -56,10 +56,23 @@ The proxy type.
 Perform the search directly into AWS bucket (slower, but doesn't go through SciHub).
 * -v/--verbose:
 Produces verbose output/logs.
+* -sen/--sensor <S2|L8>
+The sensor (product) type. Supported values are S2 or L8. Default is S2
 * -b/--bands <band1  band2 ...>:
 The list of S2/L8 band names, space-separated, to be downloaded
-* -s22/--s2pt <S2MSI1C|S2MSI2Ap>:
-Sentinel-2 product type
+* -s2t/--s2pt <S2MSI1C|S2MSI2Ap>:
+Sentinel-2 product type. Default is S2MSI1C
+* -l8col/--l8col <PRE|C1>
+Landsat 8 collection to be queried. Default is C1
+* -l8t/--l8pt <RT|T1|T2>
+Landsat 8 product type
+* -q/--query
+Only perform query and return product names in a file named 'results.txt'
+* -pre/--preops
+Search for Sentinel-2B products in the Pre-Operational Hub
+* -m/--mode <OVERWRITE|RESUME|COPY|SYMLINK>
+The mode of fetching or downloading products. Default is OVERWRITE (which implies download)
+
   
 ## Usage examples
 ### Offline mode
