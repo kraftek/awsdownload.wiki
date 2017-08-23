@@ -1,4 +1,4 @@
-# S2Product Download Wiki
+# ProductDownload Wiki
 ## Command Line Parameters Reference
 * -o/--out <folder>:
 The folder in which the products will be downloaded. It is created if it doesn't exist. The parameter is mandatory. This option is exclusive with -i/--input.
@@ -76,6 +76,8 @@ The mode of fetching or downloading products. Default is OVERWRITE (which implie
   
 ## Usage examples
 ### Offline mode
-java -jar S2ProductDownloader-1.0.jar --input /home/productfolder --ma NAN
+java -jar ProductDownload.jar --input /home/productfolder --ma NAN
 ### Online mode
-java -jar S2ProductDownloader-1.0.jar --user <scihub_user> --password <scihub_pwd> --out /home/download --tiles 32UQU --ma NAN --products S2A_OPER_PRD_MSIL1C_PDMC_20160318T235357_R022_V20150803T101010_20150803T101010 --store AWS
+java -jar ProductDownloader.jar --user <scihub_user> --password <scihub_pwd> --out /home/download --tiles 32UQU --ma NAN --products S2A_OPER_PRD_MSIL1C_PDMC_20160318T235357_R022_V20150803T101010_20150803T101010 --store AWS
+
+More examples can be found in the unit tests.
